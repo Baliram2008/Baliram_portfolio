@@ -12,12 +12,12 @@ const SKILLS = [
     desc: 'Component-based UIs, state management and reusable structure for interfaces that scale without getting messy.',
   },
   {
-    num: '04',
+    num: '03',
     name: 'MySQL',
     desc: 'Comfortable writing queries and structuring relational databases to back real applications.'
   },
   {
-    num: '05',
+    num: '04',
     name: 'Python',
     desc: 'Building strong Python fundamentals through problem-solving and small programs, as the foundation for my move into AI and machine learning.'
   },
