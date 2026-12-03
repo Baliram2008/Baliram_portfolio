@@ -5,14 +5,13 @@ const ROW1 = [
   { icon: Code2, label: 'JavaScript' },
   { icon: Palette, label: 'HTML & CSS' },
   { icon: Code2, label: 'React.js' },
-  { icon: Server, label: 'Node.js' },
+  
 ]
 
 const ROW2 = [
   { icon: Database, label: 'MySQL' },
   { icon: Brain, label: 'Python' },
   { icon: LineChart, label: 'Machine Learning' },
-  { icon: Terminal, label: 'VS Code' },
   
 ]
 

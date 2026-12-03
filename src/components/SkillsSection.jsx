@@ -12,14 +12,14 @@ const SKILLS = [
     desc: 'Component-based UIs, state management and reusable structure for interfaces that scale without getting messy.',
   },
   {
-    num: '03',
-    name: 'Node.js',
-    desc: 'Comfortable with the server side basics — enough to understand how the frontend connects to real data.',
-  },
-  {
     num: '04',
     name: 'MySQL',
     desc: 'Comfortable writing queries and structuring relational databases to back real applications.'
+  },
+  {
+    num: '05',
+    name: 'Python',
+    desc: 'Building strong Python fundamentals through problem-solving and small programs, as the foundation for my move into AI and machine learning.'
   },
   {
     num: '05',
