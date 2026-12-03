@@ -66,7 +66,7 @@ export default function HeroSection() {
               className="text-ink font-light uppercase tracking-wide leading-snug max-w-[160px] sm:max-w-[220px] md:max-w-[260px]"
               style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
             >
-              a web developer becoming an ai/ml engineer
+              a frontend developer becoming an ai/ml engineer
             </p>
           </FadeIn>
           <FadeIn delay={0.5} y={20}>
