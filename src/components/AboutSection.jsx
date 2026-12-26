@@ -42,7 +42,7 @@ export default function AboutSection() {
         </FadeIn>
 
         <AnimatedText
-          text="I'm a second-year BCA student and frontend developer, building with HTML, CSS, JavaScript, React.js and MySQL — and now working my way into AI/ML engineering. I care about interfaces that feel considered, and I care about systems that learn. Let's build something worth showing."
+          text="I am a second-year BCA student with a focused interest in AI and machine learning. I am building a strong foundation in data and problem-solving through consistent practice and structured learning. My goal is to become an engineer who creates reliable, intelligent systems that solve real problems, and I am eager to learn, collaborate and grow."
           className="text-ink font-medium text-center leading-relaxed max-w-[560px]"
         />
       </div>
