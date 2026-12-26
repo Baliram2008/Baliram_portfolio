@@ -3,28 +3,33 @@ import FadeIn from './FadeIn'
 const SKILLS = [
   {
     num: '01',
-    name: 'Frontend Development',
-    desc: 'Building clean, responsive interfaces with HTML, CSS and JavaScript — with real attention to layout and detail.',
+    name: 'Python',
+    desc: 'Building strong fundamentals through problem-solving and small programs, the base for everything I do in data and machine learning.',
   },
   {
     num: '02',
-    name: 'React.js',
-    desc: 'Component-based UIs, state management and reusable structure for interfaces that scale without getting messy.',
+    name: 'NumPy',
+    desc: 'Working with arrays and numerical operations, the fast computation layer that data science and ML libraries are built on.',
   },
   {
     num: '03',
-    name: 'MySQL',
-    desc: 'Comfortable writing queries and structuring relational databases to back real applications.'
+    name: 'Pandas',
+    desc: 'Loading, cleaning and analysing tabular data with DataFrames, turning raw datasets into something ready for modelling.',
   },
   {
     num: '04',
-    name: 'Python',
-    desc: 'Building strong Python fundamentals through problem-solving and small programs, as the foundation for my move into AI and machine learning.'
+    name: 'Matplotlib',
+    desc: 'Visualising data with charts and plots to spot patterns, compare results and explain findings clearly.',
   },
   {
     num: '05',
-    name: 'AI / ML — in progress',
-    desc: 'Learning Python and core machine learning concepts, building toward a future as an AI/ML engineer.',
+    name: 'MySQL',
+    desc: 'Writing queries and structuring relational databases to store, retrieve and analyse data for real applications.',
+  },
+  {
+    num: '06',
+    name: 'Machine Learning',
+    desc: 'Learning the core concepts, from training models to evaluating them, and applying them step by step with Python.',
   },
 ]
 
