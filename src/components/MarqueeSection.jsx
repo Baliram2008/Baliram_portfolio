@@ -2,15 +2,15 @@ import { useEffect, useRef, useState } from 'react'
 import { Code2, Palette, Server, Database, Brain } from 'lucide-react'
 
 const ROW1 = [
-  { icon: Code2, label: 'JavaScript' },
-  { icon: Palette, label: 'HTML & CSS' },
-  { icon: Code2, label: 'React.js' },
+  { icon: Code2, label: 'Python' },
+  { icon: Palette, label: 'Numpy' },
+  { icon: Code2, label: 'Pandas' },
 ]
 
 const ROW2 = [
-  { icon: Server, label: 'Node.js' },
-  { icon: Database, label: 'MySQL' },
-  { icon: Brain, label: 'Python' },
+  { icon: Server, label: 'Machine Learning' },
+  { icon: Database, label: 'Matplotlib' },
+  { icon: Brain, label: 'MySQL' },
 ]
 
 function Tile({ icon: Icon, label }) {
