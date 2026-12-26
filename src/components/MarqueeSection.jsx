@@ -1,22 +1,23 @@
 import { useEffect, useRef, useState } from 'react'
-import { Code2, Palette, Server, Database, Brain } from 'lucide-react'
+import { SiPython, SiNumpy, SiPandas, SiMysql, SiScikitlearn } from 'react-icons/si'
+import { FaChartBar } from 'react-icons/fa'
 
 const ROW1 = [
-  { icon: Code2, label: 'Python' },
-  { icon: Palette, label: 'Numpy' },
-  { icon: Code2, label: 'Pandas' },
+  { icon: SiPython, label: 'Python', color: '#4B8BBE' },
+  { icon: SiNumpy, label: 'NumPy', color: '#4DABCF' },
+  { icon: SiPandas, label: 'Pandas', color: '#E70488' },
 ]
 
 const ROW2 = [
-  { icon: Server, label: 'Machine Learning' },
-  { icon: Database, label: 'Matplotlib' },
-  { icon: Brain, label: 'MySQL' },
+  { icon: FaChartBar, label: 'Matplotlib', color: '#11557C' },
+  { icon: SiMysql, label: 'MySQL', color: '#00A3C4' },
+  { icon: SiScikitlearn, label: 'Machine Learning', color: '#F7931E' },
 ]
 
-function Tile({ icon: Icon, label }) {
+function Tile({ icon: Icon, label, color }) {
   return (
     <div className="flex-shrink-0 w-[28vw] sm:w-[300px] h-[110px] sm:h-[170px] rounded-2xl border border-line bg-white/[0.02] flex flex-col items-center justify-center gap-2 sm:gap-3">
-      <Icon className="w-7 h-7 sm:w-10 sm:h-10 text-ink" strokeWidth={1.3} />
+      <Icon className="w-7 h-7 sm:w-12 sm:h-12" style={{ color }} />
       <span className="text-ink text-[10px] sm:text-sm uppercase tracking-wider font-medium text-center px-1">
         {label}
       </span>
