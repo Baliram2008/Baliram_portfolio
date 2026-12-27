@@ -4,12 +4,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: '#0C0C0C',
-        ink: '#D7E2EA',
-        line: 'rgba(215,226,234,0.15)',
+        bg: '#09090B',
+        surface: '#111114',
+        surface2: '#18181C',
+        ink: '#E8EAED',
+        muted: '#9AA0A9',
+        gold: '#F5B544',
+        goldDeep: '#E58A2B',
+        line: 'rgba(255,255,255,0.08)',
       },
       fontFamily: {
-        sans: ['Kanit', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Kanit', 'Inter', 'sans-serif'],
+      },
+      boxShadow: {
+        glow: '0 0 40px -10px rgba(245,181,68,0.55)',
+        card: '0 20px 50px -25px rgba(0,0,0,0.8)',
       },
     },
   },

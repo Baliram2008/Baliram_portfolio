@@ -2,36 +2,106 @@
 @tailwind components;
 @tailwind utilities;
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  color-scheme: dark;
+}
 
-html, body, #root {
-  background: #0C0C0C;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: #09090b;
 }
 
 body {
-  font-family: 'Kanit', sans-serif;
-  color: #D7E2EA;
+  background: #09090b;
+  color: #e8eaed;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.main-wrapper {
-  overflow-x: clip;
+::selection {
+  background: #f5b544;
+  color: #09090b;
 }
 
-.hero-heading {
-  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+/* Gradient text helpers */
+.text-silver {
+  background: linear-gradient(180deg, #f6f7f9 0%, #9aa3ae 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation-duration: 0.001ms !important;
-    transition-duration: 0.001ms !important;
+.text-gold-grad {
+  background: linear-gradient(120deg, #ffd27a 0%, #f5b544 45%, #e58a2b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.bg-gold-grad {
+  background: linear-gradient(120deg, #ffd27a 0%, #f5b544 50%, #e58a2b 100%);
+}
+
+/* Glass surface */
+.glass {
+  background: rgba(17, 17, 20, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Faded grid backdrop */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(ellipse 75% 60% at 50% 0%, #000 30%, transparent 78%);
+}
+
+/* Spinning gold ring around the hero photo */
+.photo-ring {
+  background: conic-gradient(from 0deg, #f5b544, #e58a2b, rgba(245, 181, 68, 0) 45%, #ffd27a, #f5b544);
+  animation: ring-spin 10s linear infinite;
+}
+
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
   }
 }
 
-.focus-ring:focus-visible {
-  outline: 2px solid #D7E2EA;
+@keyframes blob-a {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(6%, 8%) scale(1.12); }
+}
+
+@keyframes blob-b {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-8%, -6%) scale(1.1); }
+}
+
+.blob-a { animation: blob-a 14s ease-in-out infinite; }
+.blob-b { animation: blob-b 18s ease-in-out infinite; }
+
+/* Keyboard focus */
+:focus-visible {
+  outline: 2px solid #f5b544;
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .photo-ring,
+  .blob-a,
+  .blob-b {
+    animation: none;
+  }
 }
